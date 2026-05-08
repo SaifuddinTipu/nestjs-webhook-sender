@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/nestjs-webhook-sender.svg)](https://www.npmjs.com/package/nestjs-webhook-sender)
 [![npm downloads](https://img.shields.io/npm/dm/nestjs-webhook-sender.svg)](https://www.npmjs.com/package/nestjs-webhook-sender)
 [![license](https://img.shields.io/npm/l/nestjs-webhook-sender.svg)](LICENSE)
+[![CI](https://github.com/SaifuddinTipu/nestjs-webhook-sender/actions/workflows/ci.yml/badge.svg)](https://github.com/SaifuddinTipu/nestjs-webhook-sender/actions/workflows/ci.yml)
 [![tests](https://img.shields.io/badge/tests-57%20passing-brightgreen.svg)](https://github.com/SaifuddinTipu/nestjs-webhook-sender)
 
 > Production-ready NestJS module for outbound webhook delivery.  
